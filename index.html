@@ -1,0 +1,46 @@
+<!DOCTYPE html><!DOCTYPE html>
+<html>
+<head>
+    <title>My Shop</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 My E-Commerce Store</h1>
+    <p>Cart: <span id="cartCount">0</span></p>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <img src="1.jpg" />
+        <h3>iPhone</h3>
+        <p>₹80,000</p>
+        <button onclick="addToCart('iPhone',80000)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="2.jpg" />
+        <h3>Laptop</h3>
+        <p>₹55,000</p>
+        <button onclick="addToCart('Laptop',55000)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="3.jpg" />
+        <h3>Headphones</h3>
+        <p>₹2,500</p>
+        <button onclick="addToCart('Headphones',2500)">Add to Cart</button>
+    </div>
+
+</section>
+
+<h2>🛍️ Cart Items</h2>
+<ul id="cartList"></ul>
+
+<p><b>Total: ₹<span id="total">0</span></b></p>
+
+<script src="index.js"></script>
+</body>
+</html>
